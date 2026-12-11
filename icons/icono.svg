@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fondo oscuro -->
+  <rect width="512" height="512" rx="100" fill="#0f172a"/>
+  
+  <!-- Bosque ardiendo (fondo) -->
+  <path d="M50 400 L120 250 L180 350 L250 200 L320 380 L400 220 L462 400 Z" fill="#334155" opacity="0.5"/>
+  <path d="M100 400 L160 280 L220 380 L280 250 L350 400 Z" fill="#1e293b" opacity="0.8"/>
+  
+  <!-- Llamas -->
+  <path d="M300 420 Q350 350 320 280 Q380 320 400 220 Q430 300 420 380 Q460 350 462 420 Z" fill="#f87171"/>
+  <path d="M320 420 Q360 360 340 310 Q390 340 410 260 Q430 330 430 400 Q450 380 450 420 Z" fill="#f59e0b"/>
+  <path d="M350 420 Q380 370 370 340 Q400 360 410 310 Q420 360 420 420 Z" fill="#fef08a"/>
+  
+  <!-- Comisario (Estrella de Sheriff) -->
+  <g transform="translate(180, 200) scale(1.2)">
+    <path d="M50 0 L63 25 L90 25 L70 45 L80 75 L50 55 L20 75 L30 45 L10 25 L37 25 Z" fill="#38bdf8" stroke="#0f172a" stroke-width="4"/>
+    <circle cx="50" cy="40" r="10" fill="#0f172a"/>
+  </g>
+  
+  <!-- Antorcha / Kerosene -->
+  <g transform="translate(120, 320)">
+    <rect x="20" y="30" width="10" height="60" fill="#78350f" rx="3"/>
+    <path d="M10 20 Q25 0 40 20 Q25 40 10 20 Z" fill="#f87171"/>
+    <path d="M15 22 Q25 10 35 22 Q25 30 15 22 Z" fill="#fef08a"/>
+  </g>
+</svg>

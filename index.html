@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Quini Lab — Mapa de combinaciones</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🧪 Quini Lab</h1>
+    <p class="sub">Mapa visual de combinaciones · Laboratorio de aciertos</p>
+    
+    <button id="btnAddSorteo">➕ Cargar nuevo sorteo</button>
+    
+    <div class="stats" id="stats">Cargando…</div>
+
+    <!-- AVISO DEL ÚLTIMO SORTEO -->
+    <div id="aviso-ultimo" style="display: none; background: var(--panel); border: 2px solid var(--accent); border-radius: 8px; padding: 15px; margin: 15px auto; max-width: 600px; text-align: center; box-shadow: 0 4px 15px rgba(56, 189, 248, 0.2);"></div>
+
+    <!-- TOP 3 -->
+    <div id="top3-container" class="top3-grid"></div>
+  </header>
+
+  <main>
+    <section id="grid" class="grid" aria-label="Bloques de combinaciones"></section>
+  </main>
+
+  <!-- Modal de combinaciones -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close" id="closeModal" aria-label="Cerrar">✕</button>
+      <h2 id="modalTitle"></h2>
+      <div id="modalList" class="combo-list"></div>
+    </div>
+  </div>
+
+  <!-- Modal para cargar sorteo -->
+  <div id="modalAdd" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content" style="max-width: 400px;">
+      <button class="close" id="closeModalAdd" aria-label="Cerrar">✕</button>
+      <h2>➕ Cargar nuevo sorteo</h2>
+      <form id="formAddSorteo" class="add-form">
+        <label>Fecha:</label>
+        <input type="date" id="inputFecha" required>
+        
+        <label>6 Números (separados por coma o espacio):</label>
+        <input type="text" id="inputNumeros" placeholder="Ej: 7, 9, 11, 20, 21, 39" required>
+        
+        <button type="submit" class="btn-save">Guardar Sorteo</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+    <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(console.error);
+    }
+  </script>
+  <!-- El service worker se registra automáticamente, no hace falta ponerlo acá si no lo querés, pero lo dejamos por si acaso -->
+</body>
+</html>
